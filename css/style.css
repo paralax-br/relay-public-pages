@@ -1,0 +1,36 @@
+:root { --bg:#09090d; --surface:#17181e; --text:#e8e8ee; --muted:#a3a4b0; --brand:#f6aa1c; --line:#26272e; }
+@media (prefers-color-scheme: light) {
+  :root { --bg:#fafafc; --surface:#f3f4f7; --text:#17181e; --muted:#5b5c68; --brand:#b36b00; --line:#d3d4da; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 'Segoe UI',Inter,system-ui,sans-serif; }
+header, main, footer { max-width:760px; margin:0 auto; padding-left:20px; padding-right:20px; }
+header { display:flex; align-items:center; justify-content:space-between; padding-top:28px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+header img { height:34px; display:block; }
+.logo-light { display:none; }
+nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+nav a:hover { color:var(--brand); }
+main { padding-top:32px; padding-bottom:48px; }
+h1 { font-size:32px; line-height:1.2; margin:0 0 8px; }
+h2 { font-size:21px; margin:36px 0 8px; }
+.meta { color:var(--muted); font-size:14px; }
+.note { color:var(--muted); font-size:14px; background:var(--surface); border-left:3px solid var(--brand); padding:12px 16px; border-radius:6px; margin-top:32px; }
+a { color:var(--brand); }
+ul { padding-left:22px; }
+li { margin:4px 0; }
+.cards { display:grid; gap:14px; margin-top:28px; }
+.cards a { display:block; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:18px 20px; text-decoration:none; color:var(--text); }
+.cards a:hover { border-color:var(--brand); }
+.cards strong { display:block; font-size:18px; }
+.cards span { color:var(--muted); font-size:14px; }
+footer { padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+@media (prefers-color-scheme: light) { .logo-dark { display:none; } .logo-light { display:block; } }
+
+/* Table of contents (built by js/main.js on the legal pages) */
+.toc { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 20px; margin:24px 0; }
+.toc strong { display:block; font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:6px; }
+.toc ol { margin:0; padding-left:20px; }
+.toc a { text-decoration:none; }
+.toc a:hover { text-decoration:underline; }
+nav a[aria-current="page"] { color:var(--brand); }
+h2 { scroll-margin-top:16px; }
